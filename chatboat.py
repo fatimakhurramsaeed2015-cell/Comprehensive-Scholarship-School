@@ -222,15 +222,7 @@ with st.sidebar:
 # =========================
 # GROQ API KEY
 # =========================
-api_key = os.environ.get("GROQ_API_KEY") or st.secrets.get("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", None)
-
-if not api_key:
-    st.error(
-        "No Groq API key found. Set the `GROQ_API_KEY` environment variable "
-        "or add it to `.streamlit/secrets.toml`.",
-        icon="🚫",
-    )
-    st.stop()
+api_key = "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"
 
 client = Groq(api_key=api_key)
 
